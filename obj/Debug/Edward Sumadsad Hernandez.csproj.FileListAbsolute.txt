@@ -1,0 +1,7 @@
+C:\Users\genes\source\repos\Edward Sumadsad Hernandez\Edward Sumadsad Hernandez\bin\Debug\Edward Sumadsad Hernandez.exe.config
+C:\Users\genes\source\repos\Edward Sumadsad Hernandez\Edward Sumadsad Hernandez\bin\Debug\Edward Sumadsad Hernandez.exe
+C:\Users\genes\source\repos\Edward Sumadsad Hernandez\Edward Sumadsad Hernandez\bin\Debug\Edward Sumadsad Hernandez.pdb
+C:\Users\genes\source\repos\Edward Sumadsad Hernandez\Edward Sumadsad Hernandez\obj\Debug\Edward Sumadsad Hernandez.csproj.AssemblyReference.cache
+C:\Users\genes\source\repos\Edward Sumadsad Hernandez\Edward Sumadsad Hernandez\obj\Debug\Edward Sumadsad Hernandez.csproj.CoreCompileInputs.cache
+C:\Users\genes\source\repos\Edward Sumadsad Hernandez\Edward Sumadsad Hernandez\obj\Debug\Edward Sumadsad Hernandez.exe
+C:\Users\genes\source\repos\Edward Sumadsad Hernandez\Edward Sumadsad Hernandez\obj\Debug\Edward Sumadsad Hernandez.pdb
